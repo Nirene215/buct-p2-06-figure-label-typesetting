@@ -1,0 +1,8 @@
+# 科研绘图·文字修正与中英双语排版 · Python 依赖
+# 说明：排字/合成脚本 scripts/figure.py 使用 Pillow；读取字体映射、结果校验为可选。
+# 详见 references/layout.md、references/verification.md。
+Pillow>=9.2
+# 可选：读取字体字符映射
+fonttools>=4.34
+# 可选：按 JSON Schema 校验结果
+jsonschema>=4.18
